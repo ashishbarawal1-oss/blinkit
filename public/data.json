@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Vegetables & Fruits",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707737020723-9"
+  },
+  {
+    "id": 2,
+    "name": "Dairy, Bread & Eggs",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707737992954-4"
+  },
+  {
+    "id": 3,
+    "name": "Cold Drinks & Juices",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707809053919-9"
+  },
+  {
+    "id": 4,
+    "name": "Snacks & Munchies",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707737020723-11"
+  },
+  {
+    "id": 5,
+    "name": "Bakery & Biscuits",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1708328156106-4"
+  },
+  {
+    "id": 6,
+    "name": "Breakfast & Instant Food",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707737020723-13"
+  },
+  {
+    "id": 7,
+    "name": "Tea, Coffee & More",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1707737020723-15"
+  },
+  {
+    "id": 8,
+    "name": "Cleaning Essentials",
+    "image": "https://cdn.grofers.com/app/images/category/cms_images/rc-upload-1708328220023-3"
+  }
+]
